@@ -1,0 +1,38 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.cache
+
+# Virtual environments
+venv/
+env/
+yolo_env/
+
+# Training outputs
+# Ignore training outputs except the final daytime model
+**/runs/*
+!detect_daytime/runs/
+detect_daytime/runs/*
+!detect_daytime/runs/detect/
+detect_daytime/runs/detect/*
+!detect_daytime/runs/detect/vehicle_training-5/
+detect_daytime/runs/detect/vehicle_training-5/*
+!detect_daytime/runs/detect/vehicle_training-5/weights/
+detect_daytime/runs/detect/vehicle_training-5/weights/*
+!detect_daytime/runs/detect/vehicle_training-5/weights/best.pt
+!detect_daytime/runs/detect/vehicle_training-5/weights/last.pt
+
+# Large video files
+*.avi
+*.mp4
+*.mov
+
+# Zero-DCE++ training data
+**/Zero-DCE++/data/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db

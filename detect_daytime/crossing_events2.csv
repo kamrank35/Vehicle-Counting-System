@@ -1,0 +1,8 @@
+event_number,video_timestamp_seconds,frame_number,track_id,vehicle_class,direction,confidence,center_x,line_1_x,line_2_x
+1,1300.2,32505,1,Car,RIGHT_TO_LEFT,0.85,249,275,825
+2,1301.12,32528,3,Tempo,LEFT_TO_RIGHT,0.895,830,275,825
+3,1301.36,32534,5,Auto Rickshaw,RIGHT_TO_LEFT,0.906,822,275,825
+4,1301.52,32538,4,Truck Multi-Axle,LEFT_TO_RIGHT,0.885,829,275,825
+5,1302.48,32562,7,Car,RIGHT_TO_LEFT,0.782,815,275,825
+6,1303.44,32586,10,Car,LEFT_TO_RIGHT,0.791,297,275,825
+7,1303.52,32588,9,Motor Cycle,RIGHT_TO_LEFT,0.808,824,275,825
